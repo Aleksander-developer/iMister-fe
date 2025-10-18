@@ -11,8 +11,8 @@
     "test": "ng test",
     "lint": "ng lint",
     "dev:ssr": "ng run app:serve-ssr",
-    "serve:ssr": "node dist/iMister/server/main.js",
-    "build:ssr": "ng build --configuration production && ng run iMister-fe:server:production",
+    "serve:ssr": "node dist/app/server/main.js",
+    "build:ssr": "ng build --configuration production && ng run app:server:production",
     "prerender": "ng run app:prerender"
   },
   "private": true,
@@ -54,6 +54,7 @@
     "@ionic/angular-toolkit": "^12.0.0",
     "@types/express": "^5.0.1",
     "@types/jasmine": "~5.1.0",
+    "@types/jsdom": "^27.0.0",
     "@types/node": "^20.17.19",
     "@typescript-eslint/eslint-plugin": "^8.18.0",
     "@typescript-eslint/parser": "^8.18.0",

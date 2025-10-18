@@ -14,7 +14,11 @@ const routes: Routes = [
   {
     path: 'board',
     loadChildren: () => import('./pages/board/board.module').then( m => m.BoardPageModule)
+  },  {
+    path: 'board',
+    loadChildren: () => import('./pages/board/board.module').then( m => m.BoardPageModule)
   },
+
 ];
 
 @NgModule({
